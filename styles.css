@@ -1,0 +1,234 @@
+/* EagleNav responsive room page */
+* {
+  box-sizing:border-box
+}
+
+body {
+  margin:0;
+  background:#f2f5f3;
+  color:#172b25;
+  font-family:system-ui,-apple-system,sans-serif;
+  font-size:18px;
+  line-height:1.6
+}
+
+header {
+  background:#173d35;
+  color:white;
+  padding:22px max(24px,calc((100% - 720px)/2));
+  display:flex;
+  align-items:center;
+  gap:12px
+}
+
+.mark {
+  display:grid;
+  place-items:center;
+  width:40px;
+  height:40px;
+  border:1px solid #aac5b8;
+  border-radius:12px;
+  color:#f4d57b;
+  font-size:24px
+}
+
+header strong {
+  font-size:23px;
+  letter-spacing:-.8px
+}
+
+header span:last-child {
+  margin-left:auto;
+  font-size:14px;
+  color:#d7e6dc
+}
+
+main {
+  max-width:720px;
+  margin:48px auto;
+  padding:0 24px
+}
+
+.eyebrow {
+  text-transform:uppercase;
+  letter-spacing:.14em;
+  font-size:14px;
+  font-weight:750;
+  color:#49665a
+}
+
+h1 {
+  font-size:clamp(2rem,7vw,3rem);
+  line-height:1.15;
+  letter-spacing:-.04em;
+  margin:12px 0 18px
+}
+
+.intro {
+  color:#496057;
+  margin:0 0 28px
+}
+
+.card {
+  background:white;
+  border:1px solid #d6e1db;
+  border-radius:24px;
+  padding:32px;
+  box-shadow:0 10px 36px #15382b08
+}
+
+.badge {
+  display:inline-block;
+  background:#fff1c8;
+  color:#654708;
+  border-radius:6px;
+  padding:4px 10px;
+  font-size:14px;
+  font-weight:700
+}
+
+.building {
+  margin:24px 0 0;
+  color:#496057
+}
+
+h2 {
+  font-size:2rem;
+  line-height:1.2;
+  margin:4px 0 20px;
+  letter-spacing:-.03em
+}
+
+.message {
+  border-left:3px solid #dcc367;
+  padding-left:18px;
+  margin:0 0 28px;
+  font-size:20px
+}
+
+button,select {
+  font:inherit;
+  min-height:56px;
+  border-radius:12px
+}
+
+button {
+  cursor:pointer;
+  font-weight:700
+}
+
+button:focus-visible,select:focus-visible,summary:focus-visible {
+  outline:3px solid #a15a00;
+  outline-offset:4px
+}
+
+.play {
+  width:100%;
+  background:#173d35;
+  color:white;
+  border:2px solid #173d35;
+  padding:16px
+}
+
+.play:hover {
+  background:#245545
+}
+
+.controls {
+  display:flex;
+  align-items:end;
+  gap:16px;
+  margin-top:18px
+}
+
+.controls>div {
+  flex:1
+}
+
+label {
+  display:block;
+  font-size:16px;
+  font-weight:650;
+  margin-bottom:6px
+}
+
+select {
+  width:100%;
+  background:white;
+  border:1px solid #8ca397;
+  padding:8px 12px;
+  color:#172b25
+}
+
+.stop {
+  background:white;
+  border:1px solid #8ca397;
+  padding:8px 24px;
+  color:#173d35
+}
+
+button:disabled {
+  opacity:.5;
+  cursor:default
+}
+
+.status {
+  font-size:16px;
+  color:#496057;
+  min-height:26px;
+  margin:18px 0 0
+}
+
+.help {
+  margin:26px 0;
+  color:#496057;
+  font-size:16px
+}
+
+summary {
+  cursor:pointer;
+  font-weight:650;
+  color:#173d35;
+  padding:8px 0
+}
+
+footer {
+  border-top:1px solid #d4dfd8;
+  padding:20px 0;
+  font-size:14px;
+  color:#52675e;
+  display:flex;
+  justify-content:space-between;
+  gap:16px
+}
+
+@media(max-width:480px) {
+  main {
+  margin-top:28px;
+  padding:0 18px
+}
+
+.card {
+  padding:24px
+}
+
+header {
+  padding:18px
+}
+
+header span:last-child {
+  font-size:12px
+}
+
+.controls {
+  gap:12px
+}
+
+.stop {
+  padding:8px 18px
+}
+
+
+}
+
+

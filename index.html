@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#173d35" />
+    <title>Room information · EagleNav</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <span class="mark" aria-hidden="true">⌖</span>
+      <strong>EagleNav</strong>
+      <span>Indoor navigation prototype</span>
+    </header>
+
+    <main>
+      <div class="eyebrow">Room information</div>
+      <h1>A little clarity.<br />Right at the door.</h1>
+      <p class="intro">Listen to the room information, or read it below.</p>
+
+      <section class="card" aria-labelledby="room">
+        <span class="badge">Sample room · Test only</span>
+        <p class="building">Building: ET Building</p>
+        <h2 id="room">Room C-244/C-246</h2>
+        <p class="message" id="message">
+          This is a test message. This is the ET building, Room C-244/C-246,
+          Emerging Computing Technologies. This is a multi-purpose
+          classroom/lab, used for Computational Molecular Biology, Artificial
+          Intelligence and Data Science Research, as well as the Experience Lab.
+        </p>
+
+        <button class="play" id="play" type="button">
+          ▶ &nbsp; Play room information
+        </button>
+
+        <div class="controls">
+          <div>
+            <label for="speed">Speech speed</label>
+            <select id="speed">
+              <option value="0.75">Slower</option>
+              <option value="1" selected>Normal</option>
+              <option value="1.25">Faster</option>
+            </select>
+          </div>
+          <button class="stop" id="stop" type="button" disabled>Stop</button>
+        </div>
+
+        <p class="status" id="status" role="status">
+          Ready when you are. Tap Play to listen.
+        </p>
+      </section>
+
+      <details class="help">
+        <summary>Need help listening?</summary>
+        <p>
+          Turn up your media volume and check your headphone connection. Tap
+          Play again to repeat the message. Speech speed changes apply the next
+          time you play.
+        </p>
+        <p>
+          If you use VoiceOver or TalkBack, you can read the room information
+          directly without starting playback.
+        </p>
+      </details>
+
+      <footer>
+        <span>EagleNav · Cal State LA: CS 4961 </span>
+        <span>Room identification test</span>
+      </footer>
+    </main>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
